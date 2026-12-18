@@ -1,7 +1,7 @@
-pandas
-numpy
-scikit-learn
-imbalanced-learn
-torch
-pytorch-tabnet
-streamlit
+streamlit==<your_version>
+pandas==<your_version>
+numpy==<your_version>
+joblib==<your_version>
+scikit-learn==<your_version>
+torch==<your_version>
+pytorch-tabnet==<your_version>
