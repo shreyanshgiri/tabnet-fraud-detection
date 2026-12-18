@@ -1,7 +1,8 @@
-streamlit==<your_version>
-pandas==<your_version>
-numpy==<your_version>
-joblib==<your_version>
-scikit-learn==<your_version>
-torch==<your_version>
-pytorch-tabnet==<your_version>
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.49.0
+pandas==3.1.2
+numpy==2.5.5
+joblib==1.6.0
+scikit-learn==1.10.0
+torch==2.16.0+cpu
+pytorch-tabnet==4.1.0
